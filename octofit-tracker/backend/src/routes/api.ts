@@ -14,10 +14,10 @@ apiRouter.get('/teams', async (_request, response, next) => {
 });
 apiRouter.post('/teams', async (request, response, next) => {
   try { response.status(201).json({ team: await createTeam(request.body) }); } catch (error) { next(error); }
-});
+}); 
 apiRouter.get('/leaderboard', async (_request, response, next) => {
   try { response.json({ leaderboard: await getLeaderboard() }); } catch (error) { next(error); }
-});
+}); 
 apiRouter.get('/workouts/suggestions/:userEmail', async (request, response, next) => {
   try { response.json({ suggestions: await suggestWorkouts(request.params.userEmail) }); } catch (error) { next(error); }
-});
+}); 
