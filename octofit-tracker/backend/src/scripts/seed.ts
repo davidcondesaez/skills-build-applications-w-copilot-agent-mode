@@ -13,8 +13,8 @@ async function upsertDemoUser(name: string, email: string, teamId: InstanceType<
     { upsert: true, new: true, setDefaultsOnInsert: true },
   );
   await Team.updateOne({ _id: teamId }, { $addToSet: { members: user._id } });
-  return user;
-}
+  return user;   
+}   
 
 export async function seed() {
   await connectDatabase();
