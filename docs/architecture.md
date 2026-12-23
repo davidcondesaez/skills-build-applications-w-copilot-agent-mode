@@ -30,13 +30,13 @@ OctoFit Tracker is a three-tier application for a school fitness program. The st
 
 Record your plan here before editing code.
 
-- Presentation tier decision:
-- Logic tier decision:
-- Data tier decision:
-- Activity tracking approach:
-- Team management approach:
-- Leaderboard approach:
-- Workout suggestions approach:
+- Presentation tier decision:  ok, confirmed
+- Logic tier decision:  ok, confirmed
+- Data tier decision:  ok, confirmed
+- Activity tracking approach:  ok, confirmed
+- Team management approach:  ok, confirmed
+- Leaderboard approach:  ok, confirmed
+- Workout suggestions approach:  ok, confirmed
 
 ## Test plan
 
